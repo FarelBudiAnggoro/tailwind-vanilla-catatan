@@ -1,0 +1,8 @@
+.shoe-card-vanilla {
+    width: 200px;
+    padding: 24px;         /* 24px */
+    border: 2px solid black;
+    border-radius: 8px;    /* Rounded corners */
+    margin: 40px;          /* 40px */
+    background-color: #dc2626;
+}

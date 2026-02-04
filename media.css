@@ -1,0 +1,13 @@
+/* Default untuk HP (1 Kolom) */
+.shoe-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+/* JIKA layar Minimal 768px (Laptop/Tablet) */
+@media (min-width: 768px) {
+    .shoe-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

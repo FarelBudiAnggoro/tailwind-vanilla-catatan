@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flexbox</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="flexbox.css" rel="stylesheet">
+</head>
+<body>
+    <div class="card-container">
+        <div class="shoe-card">
+            <span class="badge">Sale</span>
+        <h3 class="title">Nike Pegasus 41</h3>
+        </div>
+    </div>
+    <br>
+    <div class="flex justify-center p-5">
+        <!--  
+        (tailwind = vanilla)
+        
+        flex = display: flex;
+        justify-center = justify-content: center;
+        p-5 = padding (5*4)px;
+        -->
+        <div class="flex items-center gap-3 bg-gray-100 p-4 rounded-lg">
+            <!--  
+            (tailwind = vanilla)
+
+            flex = display: flex;
+            items-center = align-items: center;
+            gap-3 = gap: (3*4)px;
+            bg-gray-100 = background-color: #f3f4f6;
+            p-4 = padding: (4*4)px;
+            rounded-lg = border-radius: 8px;
+            -->
+            <span class="bg-red-500 text-white px-2 py-1 rounded text-xs">Sale</span>
+            <!--  
+            (tailwind = vanilla)
+            
+            bg-red-500 = background-color: #ef4444;
+            text-white = color: white;
+            px-2 py-1 = padding: 4px 8px;
+            rounded = border-radius: 4px;
+            text-xs = font-size: 12px;
+            -->
+            <h3>Nike Pegasus 41</h3>
+        </div>
+    </div>
+</body>
+</html>
